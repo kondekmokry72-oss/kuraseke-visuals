@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"kuraseke","version":"1.0.0","name":"Kuraseke Visuals","environment":"client",
+"entrypoints":{"client":["pl.kuraseke.Kuraseke"]},"mixins":["kuraseke.mixins.json"],
+"depends":{"minecraft":"1.21.4","fabricloader":">=0.16","fabric-api":"*","java":">=21"}}
